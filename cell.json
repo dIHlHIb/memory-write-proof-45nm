@@ -1,0 +1,12 @@
+{
+ "rail_mV":[970,1030], "Celsius":[0,85], "gate_shift_mV":[-25,25],
+ "initial_mV_from_rail":[0,5], "shunt_fF_per_node":[22,25],
+ "rise_ps":24, "fall_ps":24, "w_ps":"start to start, >=24",
+ "DGS":[["n","X","Y","0",6],["p","X","Y","V",2],
+        ["n","Y","X","0",6],["p","Y","X","V",2],
+        ["n","0","W","X",4],["n","V","W","Y",4]],
+ "launch":"X high, Y low. Exchange both complete sides for the other polarity.",
+ "drive":"Ideal constant complementary data. Linear W from 0 to V starting at 0, linear return at w. Hold endpoints.",
+ "test":"X < 300 mV, Y > 700 mV continuously from w+24 ps.",
+ "ratio":"Multiply the last two groups by r/2 in both charge and current. Fixed case r=2."
+}

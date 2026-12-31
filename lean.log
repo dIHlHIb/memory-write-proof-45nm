@@ -1,0 +1,8 @@
+'Window.guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Write.write' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Write.polarity' does not depend on any axioms
+'Window.Write.writeNow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Vertex.quadrant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Vertex.writeRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.Vertex.rejectedWrite' depends on axioms: [propext, Classical.choice, Quot.sound]

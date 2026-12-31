@@ -1,0 +1,34 @@
+rejected gap
+rejected overlap
+rejected changed deck
+rejected shorter pulse
+rejected clock
+rejected missing bound
+rejected bad ceiling
+rejected wrong terminal
+rejected repeated receipt
+rejected shunt
+rejected smaller guard
+rejected missing infinite hold
+rejected projection
+rejected inward rate
+rejected empty descent
+rejected jump
+rejected moved ratio
+rejected changed vertex
+rejected fractional gap
+rejected unsupported premise
+rejected missing high dwell
+rejected free data replaced by fixed
+rejected impossible tree
+rejected false high result
+rejected forged replacement ceiling
+rejected wrong input late
+rejected wrong input back
+rejected wrong input weak
+rejected truncated ratio band
+rejected false duration
+rejected missing inputs
+rejected wrong simulation horizon
+rejected impossible gradient tree
+refusal tests passed
