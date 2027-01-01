@@ -1,6 +1,6 @@
 # Writing a 45 nm model cell and keeping the bit
 
-**9 of [12 cells](twelve-cells/)** meet the write deadline for every pulse at or above their certified width. Each of the other **3** has a permitted setting where no width works.
+**9 of [12 cells](twelve-cells/)** meet the write deadline for every pulse at or above their certified width. Each of the other **3** has a permitted setting where every width misses the voltage target when the word line closes.
 For each of the nine, the refined width is at most **1.35 times** a width that misses the deadline.
 The guarantees assume continuing solutions of the 45 nm comparison model with ideal drivers.
 
@@ -16,7 +16,8 @@ Every longer pulse works with the same guarantee at its own shutdown.
 selected 6T cell uses large fingers, lumped shunts and ideal data and
 word drivers. The device law differs from default PTM simulation.
 There is no silicon, existence or uniqueness guarantee. Lean checks the
-conditional joining arguments. Offline arithmetic trusts the saved
+abstract joining arguments only: its files contain no pulse width, no
+transistor and no circuit. Offline arithmetic trusts the saved
 device bounds. [Assumptions and exact proof](METHOD.md) ·
 [Model and sources](ORIGIN.md) · [Checks and costs](RESULTS.md)
 
@@ -33,7 +34,7 @@ in the refined samples at the indicated inputs.
 Simulation used fixed data in both rows.
 The optimal robust times remain open.
 
-There are **proofs on the failing side** too. At a legal hot, low-supply
+There are **computed bounds on the failing side** too, for any solution at that point. At a legal hot, low-supply
 point, 46 ps leaves the high node at most 698 mV at shutdown. At 27 ps
 the old bit returns and stays. Thus even without simulation the
 uncertainty in a sufficient width covering every longer pulse is at
