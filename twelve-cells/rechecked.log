@@ -1,0 +1,12 @@
+A 40319 {"status": "PAIR", "point": [970, 85], "miss_mV": [-4, 699], "L_fs": 46187, "U_fs": 73033, "hold_mV": [73, 701], "regions": 3, "within": true}
+B 24888 {"status": "PAIR", "point": [950, 70], "miss_mV": [-2, 699], "L_fs": 49125, "U_fs": 77678, "hold_mV": [49, 700], "regions": 1, "within": true}
+C 21755 {"status": "PAIR", "point": [1000, 75], "miss_mV": [-9, 699], "L_fs": 44875, "U_fs": 68434, "hold_mV": [50, 704], "regions": 1, "within": true}
+D 36125 {"status": "PAIR", "point": [980, 85], "miss_mV": [8, 697], "L_fs": 53437, "U_fs": 85499, "hold_mV": [65, 704], "regions": 1, "within": true}
+E 25187 {"status": "PAIR", "point": [960, 60], "miss_mV": [-7, 699], "L_fs": 51687, "U_fs": 79791, "hold_mV": [48, 701], "regions": 1, "within": true}
+F 30622 {"status": "PAIR", "point": [990, 85], "miss_mV": [0, 699], "L_fs": 40937, "U_fs": 63963, "hold_mV": [67, 700], "regions": 2, "within": true}
+G 41445 {"status": "PAIR", "point": [980, 85], "miss_mV": [4, 699], "L_fs": 73375, "U_fs": 114648, "hold_mV": [58, 700], "regions": 2, "within": true}
+H 33963 {"status": "PAIR", "point": [930, 75], "miss_mV": [-4, 698], "L_fs": 49062, "U_fs": 77579, "hold_mV": [58, 703], "regions": 2, "within": true}
+I 30245 {"status": "PAIR", "point": [1010, 70], "miss_mV": [4, 700], "L_fs": 35062, "U_fs": 54784, "hold_mV": [81, 706], "regions": 3, "within": true}
+J 100 {"status": "NO_WIDTH", "point": [1030, 0], "miss_mV": [672, 113]}
+K 100 {"status": "NO_WIDTH", "point": [1000, 0], "miss_mV": [861, 63]}
+L 100 {"status": "NO_WIDTH", "point": [1040, 10], "miss_mV": [820, 96]}

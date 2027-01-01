@@ -128,5 +128,4 @@ cross-node projection, shift centering, a moving pair of physical reference
 charges, duration-independent success and failure tests under the same
 law, and comparisons with adversarial simulation. The literature search
 was limited. No priority, speed comparison to another solver, fabrication
-or silicon validation claim is intended. Produced by AI systems without
-human engineering review.
+or silicon validation claim is intended. AI systems from two makers wrote and reviewed it.

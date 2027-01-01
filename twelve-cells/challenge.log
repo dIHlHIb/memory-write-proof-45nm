@@ -1,0 +1,27 @@
+A miss 46.187 shutdown 5.78079 680.14295 max change on halving 7.94e-05
+A write 73.033 corner -2.2309 845.3606 17 trials through +104 ps 1.363 845.3606
+B miss 49.125 shutdown 6.36451 680.88172 max change on halving 0.0003481
+B write 77.678 corner -3.8607 855.0269 17 trials through +104 ps 0.9286 855.0269
+C miss 44.875 shutdown -2.54658 683.92715 max change on halving 0.0001405
+C write 68.434 corner -8.1827 839.3654 17 trials through +104 ps 1.269 839.3654
+D miss 53.437 shutdown 22.79067 674.94101 max change on halving 0.0002604
+D write 85.499 corner -3.0428 886.6547 17 trials through +104 ps 1.0399 886.6547
+E miss 51.687 shutdown -1.12431 684.50697 max change on halving 0.0001922
+E write 79.791 corner -4.0153 837.329 17 trials through +104 ps 0.9674 837.329
+F miss 40.937 shutdown 10.89038 678.92698 max change on halving 0.000117
+F write 63.963 corner -2.3319 840.5042 17 trials through +104 ps 1.6078 840.5042
+G miss 73.375 shutdown 15.65123 678.67612 max change on halving 0.0001554
+G write 114.648 corner -4.5943 900.7647 17 trials through +104 ps 0.6833 900.7647
+H miss 49.062 shutdown 5.49518 677.44157 max change on halving 0.0001017
+H write 77.579 corner -2.1017 843.4243 17 trials through +104 ps 1.036 843.4243
+I miss 35.062 shutdown 22.54097 672.19136 max change on halving 0.0001939
+I write 54.784 corner -3.2951 869.1009 17 trials through +104 ps 1.8192 869.1009
+J miss 24 shutdown 984.43546 0.89731 max change on halving 6.5e-06
+J miss 100 shutdown 952.09949 1.79428 max change on halving 7e-07
+J miss 500 shutdown 951.22093 1.81817 max change on halving 7e-07
+K miss 16 shutdown 985.42084 0.61847 max change on halving 1.42e-05
+K miss 100 shutdown 980.48858 0.90599 max change on halving 4e-07
+K miss 500 shutdown 980.48726 0.90606 max change on halving 4e-07
+L miss 22 shutdown 1003.35348 2.59982 max change on halving 7.1e-06
+L miss 100 shutdown 984.45083 3.71734 max change on halving 1.1e-06
+L miss 500 shutdown 984.41127 3.71961 max change on halving 1.1e-06

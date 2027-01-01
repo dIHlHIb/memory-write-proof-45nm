@@ -1,5 +1,9 @@
 # Writing a 45 nm model cell and keeping the bit
 
+**9 of [12 cells](twelve-cells/)** meet the write deadline for every pulse at or above their certified width. Each of the other **3** has a permitted setting where no width works.
+For each of the nine, the refined width is at most **1.35 times** a width that misses the deadline.
+The guarantees assume continuing solutions of the 45 nm comparison model with ideal drivers.
+
 **Allow 59 ps between the starts of the two word-line ramps** at
 pull-down, pull-up and access counts 6, 2 and 4 per side. Both ramps
 take 24 ps. At 83 ps the written low node is below 60 mV and the
@@ -68,5 +72,5 @@ python3 -B negative.py
 ```
 
 [Rebuild the bounds, check Lean or rerun the simulators](REPRODUCE.md).
-The package contains no model card or generated parameters. AI-produced
-and not reviewed by a human engineer. [MIT license](LICENSE).
+The package contains no model card or generated parameters.
+AI systems from two makers wrote and reviewed it. [MIT license](LICENSE).
